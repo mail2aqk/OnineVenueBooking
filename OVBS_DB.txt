@@ -1,0 +1,5 @@
+create database ovbs;
+use ovbs;
+create table venues(username tinytext,passwd tinytext not null,venuename tinytext not null,contact tinytext not null,city tinytext not null,addr tinytext not null,cpcty tinytext not null,price tinytext not null,vdesc tinytext not null,ownernm tinytext not null,estd tinytext not null, primary key(username(100)));
+create table venuephotos(username tinytext not null,photos mediumblob);
+create table BookVenue(cid tinytext,cname tinytext not null,mob tinytext not null,caddr tinytext not null,evdate tinytext not null,evtime tinytext not null,evtype tinytext not null,evdesc text not null,expgath tinytext not null,fur_req text not null,advpay tinytext not null,Ownerid tinytext not null,primary key(cid(100)));
